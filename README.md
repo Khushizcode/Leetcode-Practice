@@ -57,7 +57,7 @@ This is primarily a personal learning repository, but suggestions and improvemen
 
 ## 📬 Connect
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/) or check out my GitHub profile.
+Feel free to connect with me on [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/khushi-namdev-08b537325)) or check out my GitHub profile.
 
 ---
 
